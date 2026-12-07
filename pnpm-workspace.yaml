@@ -1,0 +1,10 @@
+packages:
+  - backend
+  - frontend
+
+engineStrict: true
+
+allowBuilds:
+  better-sqlite3: true
+  # Its postinstall only validates the binary, which already ships as a per-platform optional dependency.
+  '@swc/core': false
