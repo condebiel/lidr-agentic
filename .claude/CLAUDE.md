@@ -31,6 +31,7 @@ From the root:
 3. **Verify before saying "done".** Run the `check` skill on touched packages and show the real output.
 4. **Keep changes small, one package when possible.** If both are touched, finish and verify the backend (the contract) first.
 5. **No secrets in the repo.** Add env vars with `node ace env:add`.
+6. **Write in English.** All repo content (code, comments, docs, commits, PRs) goes in English, regardless of the conversation language.
 
 ## Workflow
 
