@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(pnpm lint:*)",
+      "Bash(pnpm typecheck:*)",
+      "Bash(pnpm build:*)",
+      "Bash(pnpm test:*)",
+      "Bash(pnpm format:*)",
+      "Bash(pnpm --filter * lint:*)",
+      "Bash(pnpm --filter * typecheck:*)",
+      "Bash(pnpm --filter * build:*)",
+      "Bash(pnpm --filter * test:*)",
+      "Bash(pnpm --filter * format:*)",
+      "Bash(node ace list:routes:*)",
+      "Bash(node ace test:*)",
+      "Bash(node ace make:*)",
+      "Bash(node ace migration:run:*)",
+      "Bash(node ace migration:status:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(pnpm --version)"
+    ],
+    "ask": [
+      "Bash(node ace migration:rollback:*)",
+      "Bash(node ace migration:fresh:*)",
+      "Bash(node ace migration:reset:*)",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm add:*)",
+      "Bash(pnpm --filter * add:*)",
+      "Bash(git push:*)"
+    ],
+    "deny": [
+      "Read(./backend/.env)",
+      "Read(./frontend/.env)",
+      "Read(./**/.env.local)"
+    ]
+  }
+}
